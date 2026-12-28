@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleaning & Detergent Division | TWT Whole Thang</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        twt: {
+                            red: '#E31818',
+                            redDark: '#B91212',
+                            redLight: '#EF4444',
+                            black: '#0A0A0A',
+                            dark: '#141414',
+                            card: '#FFFFFF',
+                            surface: '#F4F4F5',
+                            border: '#E4E4E7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-twt-black font-sans antialiased selection:bg-twt-red selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-twt-border shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Official Brand Logo (Inline SVG matching uploaded logo) -->
+                <a href="https://wholethang.com/" class="flex items-center gap-3 group" aria-label="TWT Whole Thang Home">
+                    <div class="flex flex-col items-center leading-none">
+                        <div class="w-full h-1 bg-twt-red rounded-full mb-1"></div>
+                        <span class="font-black text-twt-black text-2xl sm:text-3xl tracking-tight leading-none">TWT</span>
+                        <div class="w-4/5 h-1 bg-twt-red rounded-full mt-1"></div>
+                        <span class="font-extrabold text-twt-black text-[9px] sm:text-[10px] tracking-[0.18em] mt-1">WHOLE THANG</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-bold">
+                    <a href="https://wholethang.com/" class="text-twt-black hover:text-twt-red transition">Home</a>
+                    <a href="#programs" class="text-twt-black hover:text-twt-red transition">Cleaning &amp; Detergent</a>
+                    <a href="#bundle" class="text-twt-black hover:text-twt-red transition">Business Bundle</a>
+                    <a href="#faq" class="text-twt-black hover:text-twt-red transition">FAQ</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#programs" class="px-5 py-2.5 rounded-xl bg-twt-red text-white font-extrabold text-sm hover:bg-twt-redDark transition shadow-md shadow-twt-red/20">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle menu" class="md:hidden p-2 rounded-lg text-twt-black hover:text-twt-red hover:bg-zinc-100 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-twt-border px-4 py-4 space-y-3 shadow-lg">
+            <a href="https://wholethang.com/" class="block py-2 text-twt-black hover:text-twt-red font-bold">Home</a>
+            <a href="#programs" class="block py-2 text-twt-black hover:text-twt-red font-bold">Cleaning &amp; Detergent</a>
+            <a href="#bundle" class="block py-2 text-twt-black hover:text-twt-red font-bold">Business Bundle</a>
+            <a href="#faq" class="block py-2 text-twt-black hover:text-twt-red font-bold">FAQ</a>
+            <a href="#programs" class="block w-full text-center py-3 rounded-xl bg-twt-red text-white font-extrabold">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden bg-twt-surface border-b border-twt-border">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-twt-red/30 text-twt-red text-xs sm:text-sm font-extrabold uppercase tracking-wider mb-6 shadow-sm">
+                <i class="fa-solid fa-spray-can-sparkles"></i>
+                <span>TWT Business Owners Community</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight max-w-4xl mx-auto leading-tight text-twt-black">
+                Get the Plug. Build Your Brand.
+                <span class="block text-twt-red mt-2">
+                    Become Your Own Boss.
+                </span>
+            </h1>
+            <p class="mt-6 text-base sm:text-lg text-zinc-600 max-w-2xl mx-auto leading-relaxed">
+                Launch and scale a profitable wholesale cleaning &amp; detergent business—or combine it with our Liquidation Division inside one powerhouse community platform.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#programs" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-twt-red text-white font-black text-base hover:bg-twt-redDark transition shadow-lg shadow-twt-red/25">
+                    View Cleaning Programs
+                </a>
+                <a href="#bundle" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-twt-black text-white font-bold text-base hover:bg-zinc-800 transition shadow-lg">
+                    Save $97 on the Bundle
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cleaning & Detergent Division Cards -->
+    <section id="programs" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="text-center mb-14">
+            <span class="text-twt-red font-extrabold text-sm uppercase tracking-widest">TWT Cleaning &amp; Detergent Division</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-black tracking-tight text-twt-black">Choose Your Path to Wholesale Success</h2>
+            <p class="mt-3 text-zinc-600 max-w-2xl mx-auto">
+                One-time payments. Instant access. Everything you need to bypass middlemen, source direct, and build a recognizable brand.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+
+            <!-- Product 1: Cleaning & Detergent Plug ($497) -->
+            <div class="flex flex-col bg-white border-2 border-twt-border hover:border-twt-black rounded-3xl overflow-hidden shadow-xl transition duration-300">
+                <!-- Image Container -->
+                <div class="relative bg-white aspect-square w-full overflow-hidden border-b border-twt-border">
+                    <img
+                        src="TWT Cleaning Wholesale Opportunity.png"
+                        onerror="this.onerror=null; this.src='https://placehold.co/800x800/0A0A0A/E31818?text=TWT+Cleaning+%26+Detergent+Plug+%24497';"
+                        alt="TWT Cleaning & Detergent Plug"
+                        class="w-full h-full object-contain hover:scale-105 transition duration-500"
+                    >
+                    <span class="absolute top-4 left-4 px-4 py-1.5 rounded-full bg-twt-black text-white text-xs font-extrabold uppercase tracking-wider shadow-lg">
+                        Wholesale Opportunity
+                    </span>
+                </div>
+
+                <!-- Card Content -->
+                <div class="p-6 sm:p-8 flex flex-col flex-1">
+                    <h3 class="text-2xl sm:text-3xl font-black text-twt-black">TWT Cleaning &amp; Detergent Plug</h3>
+                    <div class="mt-4 flex items-baseline gap-2">
+                        <span class="text-4xl sm:text-5xl font-black text-twt-red">$497</span>
+                        <span class="text-zinc-500 text-sm font-semibold">One-Time Payment</span>
+                    </div>
+                    <p class="mt-5 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        Get direct access to vetted cleaning and detergent suppliers so you can buy wholesale, launch your own product line, and maximize your profit margins. Perfect for aspiring distributors, cleaning service owners, and reselling entrepreneurs.
+                    </p>
+
+                    <!-- Feature Checklist -->
+                    <ul class="mt-6 space-y-3 text-sm sm:text-base text-zinc-800 flex-1">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Direct cleaning &amp; detergent supplier connections</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Verified direct supplier contact information</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Insider wholesale purchasing tips &amp; negotiation strategies</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Bulk buying resources &amp; freight shipping guidance</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Private white-label product options</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Essential cleaning business setup &amp; operations resources</span>
+                        </li>
+                    </ul>
+
+                    <!-- Stripe Checkout Button -->
+                    <a
+                        href="https://buy.stripe.com/fZu14fdKG4Wd8Qy2C01kA08"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="mt-8 w-full py-4 rounded-2xl bg-twt-black hover:bg-zinc-800 text-white font-black text-center text-lg shadow-lg transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2"
+                    >
+                        <span>Get the Plug — $497</span>
+                        <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 2: Build Your Brand ($997) -->
+            <div class="flex flex-col bg-white border-2 border-twt-red rounded-3xl overflow-hidden shadow-2xl shadow-twt-red/10 transition duration-300">
+                <!-- Image Container -->
+                <div class="relative bg-white aspect-square w-full overflow-hidden border-b border-twt-border">
+                    <img
+                        src="TWT Build Your Brand Masterclass.png"
+                        onerror="this.onerror=null; this.src='https://placehold.co/800x800/0A0A0A/E31818?text=TWT+Build+Your+Brand+%24997';"
+                        alt="TWT Build Your Brand"
+                        class="w-full h-full object-contain hover:scale-105 transition duration-500"
+                    >
+                    <span class="absolute top-4 left-4 px-4 py-1.5 rounded-full bg-twt-red text-white text-xs font-extrabold uppercase tracking-wider shadow-lg">
+                        Premium Business Development
+                    </span>
+                </div>
+
+                <!-- Card Content -->
+                <div class="p-6 sm:p-8 flex flex-col flex-1">
+                    <h3 class="text-2xl sm:text-3xl font-black text-twt-black">TWT Build Your Brand</h3>
+                    <div class="mt-4 flex items-baseline gap-2">
+                        <span class="text-4xl sm:text-5xl font-black text-twt-red">$997</span>
+                        <span class="text-zinc-500 text-sm font-semibold">One-Time Payment</span>
+                    </div>
+                    <p class="mt-5 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        Take your cleaning and detergent business to the next level with personalized guidance and a complete brand-building strategy. Our flagship advisory program designed to transform supplier access into a recognizable, scalable brand.
+                    </p>
+
+                    <!-- Feature Checklist -->
+                    <ul class="mt-6 space-y-3 text-sm sm:text-base text-zinc-800 flex-1">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span class="font-bold text-twt-black">Includes everything in the $497 Cleaning &amp; Detergent Plug</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Private 60-minute 1-on-1 strategy consultation</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Custom branding &amp; commercial packaging guidance</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>High-converting marketing strategies</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Customer acquisition &amp; contract sourcing frameworks</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-twt-red mt-1"></i>
+                            <span>Personalized 1-on-1 guidance &amp; ongoing support</span>
+                        </li>
+                    </ul>
+
+                    <!-- Stripe Checkout Button -->
+                    <a
+                        href="https://buy.stripe.com/dRm8wHdKG1K12sagsQ1kA07"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="mt-8 w-full py-4 rounded-2xl bg-twt-red hover:bg-twt-redDark text-white font-black text-center text-lg shadow-lg shadow-twt-red/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2"
+                    >
+                        <span>Build Your Brand — $997</span>
+                        <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Featured Combination Bundle ($897) -->
+    <section id="bundle" class="py-16 sm:py-24 bg-twt-black text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-twt-dark border-2 border-twt-red rounded-3xl overflow-hidden shadow-2xl">
+                <!-- Top Banner -->
+                <div class="bg-twt-red px-6 py-3 text-center">
+                    <span class="text-white font-black text-xs sm:text-sm uppercase tracking-widest">
+                        ★ Featured Combination &bull; Best Value &bull; Save $97 Instantly ★
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-10 lg:p-12">
+                    <!-- Bundle Image -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-2xl overflow-hidden border border-zinc-700 shadow-xl bg-white">
+                            <img
+                                src="TWT Business Builder Bundle Ad.png"
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x800/0A0A0A/E31818?text=Both+Flagship+Programs+%24897';"
+                                alt="TWT Whole Thang Business Builder Bundle"
+                                class="w-full h-auto object-contain"
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Bundle Details -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <span class="text-twt-red font-extrabold text-sm uppercase tracking-wider">Both Flagship Business Programs</span>
+                        <h2 class="mt-2 text-3xl sm:text-4xl font-black text-white leading-tight">
+                            TWT Whole Thang Business Builder Bundle
+                        </h2>
+                        <p class="mt-4 text-zinc-300 text-base leading-relaxed">
+                            Two powerhouse business opportunities. One central platform. Get complete, immediate access to <strong class="text-white">BOTH</strong> the <strong class="text-twt-red">TWT Liquidation Business Blueprint ($497 value)</strong> AND the <strong class="text-twt-red">TWT Cleaning &amp; Detergent Plug ($497 value)</strong> combined into one unified account.
+                        </p>
+
+                        <!-- Pricing Row -->
+                        <div class="mt-6 flex flex-wrap items-center gap-4">
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl sm:text-5xl font-black text-white">$897</span>
+                                <span class="text-zinc-400 text-sm font-semibold">One-Time Payment</span>
+                            </div>
+                            <span class="text-zinc-500 line-through text-lg font-bold">Regular: $994</span>
+                            <span class="px-3 py-1 rounded-lg bg-twt-red text-white text-xs font-black uppercase tracking-wider">
+                                Save $97
+                            </span>
+                        </div>
+
+                        <!-- Bundle Checklist -->
+                        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base text-zinc-200">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-twt-red"></i>
+                                <span>Both supplier resource divisions</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-twt-red"></i>
+                                <span>Both full training programs</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-twt-red"></i>
+                                <span>Access to both community sections</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-twt-red"></i>
+                                <span>One consolidated customer account</span>
+                            </div>
+                        </div>
+
+                        <!-- Stripe Bundle Button -->
+                        <div class="mt-8">
+                            <a
+                                href="https://buy.stripe.com/3cI7sD4a688p8Qy7Wk1kA06"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex w-full sm:w-auto items-center justify-center gap-3 px-10 py-4 rounded-2xl bg-twt-red hover:bg-twt-redDark text-white font-black text-lg shadow-xl shadow-twt-red/25 transition transform hover:-translate-y-0.5"
+                            >
+                                <span>Get Both Programs — $897</span>
+                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="text-center mb-12">
+            <span class="text-twt-red font-extrabold text-sm uppercase tracking-widest">Got Questions?</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-black text-twt-black">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-4">
+            <!-- FAQ Item 1 -->
+            <div class="bg-twt-surface border border-twt-border rounded-2xl overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-twt-black hover:text-twt-red transition">
+                    <span>Are these one-time payments or monthly subscriptions?</span>
+                    <i class="fa-solid fa-chevron-down text-twt-red transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                    All three options on this page—the Cleaning &amp; Detergent Plug ($497), Build Your Brand ($997), and the Business Builder Bundle ($897)—are one-time payments with no recurring monthly fees.
+                </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="bg-twt-surface border border-twt-border rounded-2xl overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-twt-black hover:text-twt-red transition">
+                    <span>What is the difference between the $497 Plug and $997 Build Your Brand?</span>
+                    <i class="fa-solid fa-chevron-down text-twt-red transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                    The $497 Cleaning &amp; Detergent Plug gives you direct supplier access, wholesale purchasing tips, bulk buying resources, and white-label options. The $997 Build Your Brand package includes everything in the $497 Plug plus a private 60-minute consultation, custom branding and packaging guidance, marketing strategies, and personalized support.
+                </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="bg-twt-surface border border-twt-border rounded-2xl overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-twt-black hover:text-twt-red transition">
+                    <span>What is included in the $897 Business Builder Bundle?</span>
+                    <i class="fa-solid fa-chevron-down text-twt-red transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                    The $897 Bundle combines both flagship programs: the TWT Liquidation Business Blueprint ($497) and the TWT Cleaning &amp; Detergent Plug ($497). You save $97 immediately and get access to both supplier divisions, both training programs, and both private community sections under one account.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-twt-black border-t border-zinc-800 py-10 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex flex-col items-center sm:items-start leading-none">
+                <div class="w-16 h-0.5 bg-twt-red rounded-full mb-1"></div>
+                <span class="font-black text-white text-xl tracking-wide">TWT</span>
+                <div class="w-12 h-0.5 bg-twt-red rounded-full mt-1"></div>
+                <span class="text-[10px] text-zinc-300 font-bold tracking-[0.15em] mt-1">WHOLE THANG</span>
+            </div>
+            <p class="text-zinc-400 text-xs sm:text-sm">
+                Build Multiple Income Streams &nbsp;|&nbsp; Access Exclusive Resources &nbsp;|&nbsp; Grow Your Business with TWT
+            </p>
+            <div class="text-zinc-500 text-xs">
+                &copy; <span id="year"></span> Whole Thang. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ accordion toggle
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+</body>
+</html>
